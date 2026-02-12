@@ -1,0 +1,81 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+h1, h2 {
+    color: #0a3d62;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #0a3d62;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Content Box */
+.container {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Lists */
+ul {
+    font-size: 16px;
+    margin-left: 40px;
+}
+
+/* Buttons / Links */
+a.button {
+    display: inline-block;
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+a.button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Footer (optional) */
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: #0a3d62;
+    color: white;
+}
