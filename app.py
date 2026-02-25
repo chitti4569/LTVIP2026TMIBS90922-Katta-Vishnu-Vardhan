@@ -15,7 +15,7 @@ def about():
 # ================= DASHBOARD =================
 @app.route("/dashboard")
 def dashboard():
-    return render_template("dashboard.html")g
+    return render_template("dashboard.html")
 # ================= STORY =================
 @app.route("/story")
 
